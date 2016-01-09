@@ -11,7 +11,7 @@ Did they attend college, did they study early childhood development?
 
 At the very least, the head teacher should be certified in EC education and have a BA or MA. [link](https://help.github.com/articles/good-resources-for-learning-git-and-github/).
 
-Is food provided?  [[my internal link|tantrum]]
+Is food provided?  [[my internal link|page 2]]
 
 What food?
 
