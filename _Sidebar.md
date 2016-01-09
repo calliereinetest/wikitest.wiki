@@ -1,3 +1,5 @@
 # Custom sidebar
 
 [[Home|Home]]
+
+[[Page 2|Page 2]]
