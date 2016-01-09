@@ -1,4 +1,4 @@
-Welcome to the wikitest wiki!
+# Welcome to the wikitest wiki!
 Questions 
 
 Is the school accredited and licensed? NAEYC
