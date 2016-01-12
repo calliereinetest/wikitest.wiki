@@ -1,5 +1,7 @@
 Questions 
 
+Questions 
+
 Is the school accredited and licensed? NAEYC
 Are the teachers credentialed?
 What training has your staff engaged in around early childhood?  
@@ -13,3 +15,4 @@ How should a teacher respond if a child hits, bites or kicks?
 Do they let children work out problems on their own or help facilitate a resolution?  
 Do they use time-outs or other disciplinary techniques?  
 How do they respond to a tantrum?
+
