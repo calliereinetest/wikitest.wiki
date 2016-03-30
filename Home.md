@@ -2,7 +2,7 @@
 > stuff with quotation marks?
 
 ***
-![picture of my grandma's house](![img_5071](https://cloud.githubusercontent.com/assets/16628375/14151075/d321b75e-f671-11e5-9168-e4418ff5c68d.JPG))
+![Grandma's house](https://cloud.githubusercontent.com/assets/16628375/14151369/27e8e9f0-f673-11e5-8160-310feea31e7e.JPG)
 
 Questions 
 
